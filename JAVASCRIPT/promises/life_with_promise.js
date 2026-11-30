@@ -12,41 +12,41 @@
 
 //cafe example with promise
 
-function orderFood() {
-    return new Promise((resolve, reject) => {
-        setTimeout(() => {
-            console.log("Food is ordered");
-            resolve();
-        }, 2000);
-    });
-}
+// function orderFood() {
+//     return new Promise((resolve, reject) => {
+//         setTimeout(() => {
+//             console.log("Food is ordered");
+//             resolve();
+//         }, 2000);
+//     });
+// }
 
-function prepareFood() {
-    return new Promise((resolve, reject) => {
-        setTimeout(() => {
-            console.log("Food is being prepared");
-            resolve();
-        }, 2000);
-    });
-}
+// function prepareFood() {
+//     return new Promise((resolve, reject) => {
+//         setTimeout(() => {
+//             console.log("Food is being prepared");
+//             resolve();
+//         }, 2000);
+//     });
+// }
 
-function Paymentstatus() {
-    return new Promise((resolve, reject) => {
-        setTimeout(() => {
-            console.log("Payment done");
-            resolve();
-        }, 2000);
-    });
-}
+// function Paymentstatus() {
+//     return new Promise((resolve, reject) => {
+//         setTimeout(() => {
+//             console.log("Payment done");
+//             resolve();
+//         }, 2000);
+//     });
+// }
 
-function takeAway() {
-    return new Promise((resolve, reject) => {
-        setTimeout(() => {
-            console.log("Food is ready for takeaway");
-            resolve();
-        }, 2000);
-    });
-}
+// function takeAway() {
+//     return new Promise((resolve, reject) => {
+//         setTimeout(() => {
+//             console.log("Food is ready for takeaway");
+//             resolve();
+//         }, 2000);
+//     });
+// }
 //traditional way to handle promise: then and catch 
 
 // orderFood()
@@ -57,20 +57,20 @@ function takeAway() {
 // .catch((error) =>console.log(error));
 
 //modern method of handling a promise
-async function processOrder() {
-    try{
-        await orderFood()
-        await prepareFood()
-        await Paymentstatus()
-        await takeAway()
-        console.log("Enjoy ur meal");
-    }
-    catch(error){
-        console.log("Order failed:",err);
+// async function processOrder() {
+//     try{
+//         await orderFood()
+//         await prepareFood()
+//         await Paymentstatus()
+//         await takeAway()
+//         console.log("Enjoy ur meal");
+//     }
+//     catch(error){
+//         console.log("Order failed:",err);
         
-    }
-}
-processOrder()
+//     }
+// }
+// processOrder()
 
 
 //modern way of handling promise: async and await
@@ -104,3 +104,37 @@ processOrder()
 //     }   
 // }
 // LoggedStatus()
+
+// Function to get user details
+
+function getUsers() {
+
+    // Fetch all users
+    fetch("https://jsonplaceholder.typicode.com/users")
+
+    // Convert response into JSON
+    .then((response) => {
+        return response.json();
+    })
+
+    // Display all users
+    .then((data) => {
+
+        data.forEach((user) => {
+
+            console.log("User Name:", user.name);
+            console.log("Email:", user.email);
+            console.log("------------------");
+
+        });
+
+    })
+
+    // Handle errors
+    .catch((error) => {
+        console.log("Error:", error);
+    });
+
+}
+
+getUsers();
