@@ -61,7 +61,7 @@
 
 //modifying HTML content
 
-//1. innerHTML: get or set html content
+//1. innerHTML: get or set html element
 
 //getting html content
 
@@ -74,4 +74,78 @@
 // let a = document.getElementById("container");
 
 // a.innerHTML = "<h2>Welcome</h2><p>JavaScript DOM</p>";
+
+//2. innerText: get or set html content
+
+// let section=document.getElementsByTagName('section')[0]
+
+// section.innerText="Heyy Im inner text"
+
+//insert one image from js
+
+// let div = document.getElementById("container");
+
+// div.innerHTML = "<img src='https://img.magnific.com/free-photo/closeup-shot-beautiful-butterfly-with-interesting-textures-orange-petaled-flower_181624-7640.jpg?semt=ais_hybrid&w=740&q=80' width='200'>";
+
+//inserting styling
+
+// let section=document.getElementsByTagName('section')[0]
+
+// section.style.color="red"
+
+// section.style.backgroundColor="yellow"
+
+//modify attributes
+
+//1. getting an attributes
+
+// let image=document.getElementsByTagName("img")[0]
+
+// console.log(image.getAttribute("src"));
+
+// console.log(image.getAttribute("alt"));
+
+//2. set attribute
+
+// let image=document.getElementsByTagName("img")[0]
+
+// console.log(image.setAttribute("src","https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScHlnxzYTczU2EtcMqGqmn7Z5Zerd3YQHcf740WvC69w&s=10"));
+
+//3. remove Atrributes
+
+//let image=document.getElementsByTagName("img")[0]
+
+// image.removeAttribute("src")
+
+//4. has attribute: It returns boolean
+
+//console.log(image.hasAttribute("src"));
+
+
+//creating an html element from js
+
+// let head=document.createElement("h1")
+
+// head.innerText="Hello JS"
+
+// document.body.append(head)
+
+//creating a vodeo tag
+
+// let head = document.createElement("video");
+
+// head.setAttribute("src", "https://cdn.pixabay.com/video/2026/11/09/388064_large.mp4");
+
+// head.setAttribute("muted", "");
+// head.setAttribute("loop", "");
+// head.setAttribute("controls", "");
+
+
+// head.style.width = "400px";
+// head.style.height = "250px";
+
+
+// document.body.append(head);
+
+//create a single video with multiple src
 
