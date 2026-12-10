@@ -144,8 +144,32 @@
 // head.style.width = "400px";
 // head.style.height = "250px";
 
-
 // document.body.append(head);
 
 //create a single video with multiple src
 
+// Creating video element
+let video = document.createElement("video");
+
+// First source
+let src1 = document.createElement("source");
+
+src1.setAttribute("src", "https://cdn.pixabay.com/video/2026/11/09/388064_large.mp4");
+src1.setAttribute("type", "video/mp4");
+
+// Second source
+let src2 = document.createElement("source");
+
+src2.setAttribute("src", "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4");
+src2.setAttribute("type", "video/mp4");
+
+// Appending sources
+video.append(src1);
+video.append(src2);
+
+// Video attributes
+video.setAttribute("controls", "");
+video.setAttribute("width", "500");
+
+// Appending video
+document.body.append(video);
