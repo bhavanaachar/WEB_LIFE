@@ -154,14 +154,12 @@ let video = document.createElement("video");
 // First source
 let src1 = document.createElement("source");
 
-src1.setAttribute("src", "https://cdn.pixabay.com/video/2026/11/09/388064_large.mp4");
-src1.setAttribute("type", "video/mp4");
+src1.setAttribute("src", "https://cdn.pixabay.com/video/2026/11/09/388064_large.mp4")
 
 // Second source
 let src2 = document.createElement("source");
 
 src2.setAttribute("src", "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4");
-src2.setAttribute("type", "video/mp4");
 
 // Appending sources
 video.append(src1);
